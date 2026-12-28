@@ -43,6 +43,6 @@ Ninguna página web es "inhackeable", pero al no existir servidor, base de datos
 
 ## Notas antes de publicar
 
-- **Correo de contacto:** los botones de correo usan `hola@pares.studio`. Si deseas otro correo, búscalo en los archivos `.html` y reemplázalo.
+- **Correo de contacto:** los botones de correo usan `ecpares@gmail.com`. Si deseas otro correo, búscalo en los archivos `.html` y reemplázalo.
 - **WhatsApp:** configurado en `+593 99 432 9876` (`https://wa.me/593994329876`).
 - **Redes sociales:** los íconos apuntan a las páginas principales de Facebook, Instagram, LinkedIn y YouTube. Reemplaza sus `href` por las URLs oficiales de PARES cuando las tengas.

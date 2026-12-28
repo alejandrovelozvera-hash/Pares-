@@ -16,14 +16,14 @@
       name: 'development',
       debug: true,
       siteUrl: 'http://localhost:8080',
-      email: 'hola@pares.studio',
+      email: 'ecpares@gmail.com',
       whatsapp: '593994329876'
     },
     production: {
       name: 'production',
       debug: false,
       siteUrl: 'https://alejandrovelozvera-hash.github.io/Pares-/',
-      email: 'hola@pares.studio',
+      email: 'ecpares@gmail.com',
       whatsapp: '593994329876'
     }
   };
