@@ -96,16 +96,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 .heading-dark { color: var(--ink); text-align: left; }
 .center-btn { text-align: center; margin-top: 42px; }
 
-/* Decoración de ondas */
-.wave-deco { position: absolute; pointer-events: none; z-index: 0; }
-.wave-deco svg { width: 100%; height: auto; }
-.wave-deco--turquoise { width: 300px; opacity: .75; }
-.wave-deco--left { top: 6%; left: -70px; }
-.wave-deco--right { top: 10%; right: -70px; transform: scaleX(-1); }
-.wave-deco--purple { width: 250px; opacity: .85; }
-.wave-deco--client-left { top: -20px; left: -60px; }
-.wave-deco--client-right { top: -20px; right: -40px; }
-
 /* =====================================================
    BARRA SUPERIOR NARANJA
    ===================================================== */
@@ -323,7 +313,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   align-items: center;
   justify-content: center;
 }
-.approach-wave { position: absolute; inset: 0; width: 100%; height: 100%; }
 .approach-photo {
   position: absolute;
   overflow: hidden;
@@ -498,59 +487,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
-
-/* =====================================================
-   CONTADORES (NÚMEROS GRANDES MORADOS)
-   ===================================================== */
-.section-stats { padding: 90px 0 130px; }
-.stats-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 64px;
-  margin-bottom: 64px;
-}
-.stat-big { position: relative; padding-left: 30px; }
-.stat-plus { position: absolute; top: -10px; left: -15px; width: 110px; height: 95px; }
-.stat-number {
-  display: block;
-  font-family: var(--font-exp);
-  font-size: 110px;
-  font-weight: 700;
-  line-height: 1;
-  color: var(--purple);
-  position: relative;
-  z-index: 1;
-}
-.stat-title {
-  display: block;
-  font-family: var(--font-exp);
-  font-size: 26px;
-  font-weight: 500;
-  line-height: 1.25;
-  color: var(--purple);
-}
-.stat-small-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  text-align: center;
-}
-.stat-small { position: relative; padding-top: 14px; }
-.stat-plus-small { width: 22px; height: 25px; margin: 0 auto 4px; }
-.stat-small .stat-number { font-size: clamp(46px, 5vw, 70px); }
-.stat-small .stat-title { font-size: 16px; line-height: 1.3; }
-.stats-closing {
-  font-family: var(--font-exp);
-  font-size: clamp(20px, 2.4vw, 30px);
-  font-weight: 300;
-  color: var(--ink);
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto;
-  padding-top: 48px;
-}
-.stats-closing strong { font-weight: 600; }
 
 /* =====================================================
    FOOTER / DECLARACIÓN / CTA VERDE
@@ -731,16 +667,12 @@ ul { list-style: none; margin: 0; padding: 0; }
   .split-banner { grid-template-columns: 1fr; }
   .split-banner-img { height: 320px; }
   .split-banner-content { padding: 50px 32px; }
-  .stats-grid { grid-template-columns: 1fr; gap: 24px; }
-  .stat-big { text-align: center; padding-left: 0; }
-  .stat-plus { position: static; display: block; margin: 0 auto -30px; width: 70px; height: 60px; }
   .declaration-grid { grid-template-columns: 1fr; text-align: center; gap: 24px; }
   .declaration-badge { margin: 0 auto; }
   .declaration-left { text-align: center; }
   .footer-bottom-inner { grid-template-columns: 1fr; text-align: center; gap: 22px; }
   .footer-nav { justify-content: center; }
   .socials--footer { justify-content: center; }
-  .wave-deco--turquoise { width: 180px; opacity: .45; }
 }
 
 @media (max-width: 640px) {
@@ -766,9 +698,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .marquee-item { width: 118px; height: 118px; flex-basis: 118px; }
   .marquee-track { gap: 18px; }
-  .stat-number { font-size: 80px; }
-  .stat-small .stat-number { font-size: 44px; }
-  .stat-small .stat-title { font-size: 13px; }
   .cta-actions { grid-template-columns: 1fr; gap: 30px; }
   .cta-box { padding: 32px 24px 38px; }
   .footer-declaration { padding: 44px 0 110px; }
