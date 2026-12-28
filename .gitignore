@@ -1,0 +1,24 @@
+# Sistema (macOS / Windows)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno y secretos (NUNCA subir a GitHub)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+
+# Dependencias y logs
+node_modules/
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# Editores
+.vscode/
+.idea/
+*.swp
